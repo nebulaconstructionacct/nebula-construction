@@ -1,0 +1,8 @@
+images/
+├── placeholder.txt
+├── logo/
+│   └── placeholder.txt
+├── projects/
+│   └── placeholder.txt
+└── gallery/
+    └── placeholder.txt
