@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,62 +7,105 @@
 <title>Nebula Construction</title>
 
 <style>
-
-body{
-font-family:Arial,sans-serif;
+*{
 margin:0;
 padding:0;
-background:#f6f7f8;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+line-height:1.6;
 }
 
 header{
-background:#1f2937;
+background:#0f172a;
 color:white;
-padding:20px;
-text-align:center;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+font-size:28px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
 }
 
 .hero{
-padding:80px 20px;
+background:#1e3a8a;
+color:white;
+padding:120px 20px;
 text-align:center;
 }
 
-.hero h1{
+.hero h2{
 font-size:48px;
+margin-bottom:20px;
 }
 
-.btn{
-background:#2563eb;
-color:white;
-padding:15px 30px;
-border-radius:8px;
-text-decoration:none;
+.hero p{
+max-width:700px;
+margin:auto;
+font-size:20px;
+}
+
+.button{
 display:inline-block;
-margin-top:20px;
+margin-top:30px;
+padding:15px 35px;
+background:#f59e0b;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.section{
+padding:70px 10%;
+}
+
+.section h3{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
 }
 
 .services{
-padding:50px;
 display:grid;
-grid-template-columns:
-repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
 }
 
 .card{
 background:white;
-padding:30px;
-border-radius:10px;
-box-shadow:0 3px 10px rgba(0,0,0,.1);
+padding:25px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card h4{
+margin-bottom:10px;
+}
+
+.why-us{
+background:#eaf1fb;
 }
 
 footer{
-background:#1f2937;
+background:#0f172a;
 color:white;
-padding:20px;
 text-align:center;
+padding:30px;
 }
-
 </style>
 
 </head>
@@ -70,50 +113,107 @@ text-align:center;
 <body>
 
 <header>
-
 <h1>Nebula Construction</h1>
 
-<p>
-Professional Construction &
-Remodeling Services
-</p>
-
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="estimate.html">Estimate</a>
+<a href="contact.html">Contact</a>
+</nav>
 </header>
 
 <section class="hero">
 
-<h1>Building Your Vision</h1>
+<h2>Building Trust. Delivering Quality.</h2>
 
 <p>
-Reliable construction services with
-quality craftsmanship.
+General contracting, remodeling, repairs, and property improvement
+services for residential and commercial clients.
 </p>
 
-<a href="#" class="btn">
+<a href="estimate.html" class="button">
 Request a Free Estimate
 </a>
 
 </section>
 
-<section class="services">
+<section class="section">
+
+<h3>Our Services</h3>
+
+<div class="services">
 
 <div class="card">
-<h3>Kitchen Remodels</h3>
+<h4>General Contracting</h4>
+<p>Residential and commercial project management.</p>
 </div>
 
 <div class="card">
-<h3>Bathroom Remodels</h3>
+<h4>Remodels & Renovations</h4>
+<p>Kitchens, bathrooms, and whole-property upgrades.</p>
 </div>
 
 <div class="card">
-<h3>Commercial Projects</h3>
+<h4>Drywall, Paint & Trim</h4>
+<p>Professional finishing and repair services.</p>
+</div>
+
+<div class="card">
+<h4>Flooring & Tile</h4>
+<p>Installation and repair solutions.</p>
+</div>
+
+<div class="card">
+<h4>Fencing & Decks</h4>
+<p>Outdoor improvements and construction.</p>
+</div>
+
+<div class="card">
+<h4>Property Maintenance</h4>
+<p>Reliable repair and maintenance services.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section why-us">
+
+<h3>Why Choose Nebula Construction?</h3>
+
+<div class="services">
+
+<div class="card">
+✅ Quality Craftsmanship
+</div>
+
+<div class="card">
+✅ Honest Estimates
+</div>
+
+<div class="card">
+✅ Reliable Communication
+</div>
+
+<div class="card">
+✅ Attention to Detail
+</div>
+
 </div>
 
 </section>
 
 <footer>
 
+<p>
 Nebula Construction
+</p>
+
+<p>
+Serving Residential & Commercial Clients
+</p>
 
 </footer>
 
